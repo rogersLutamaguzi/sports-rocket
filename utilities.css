@@ -1,0 +1,8 @@
+.btn {
+	color: #fff;
+	border: 1px solid black;
+	border-radius: 8px;
+	padding: 4px;
+	background-color: #1e3a8a;
+	max-width: fit-content;
+}
